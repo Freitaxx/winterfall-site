@@ -1,0 +1,9 @@
+WINTERFALL — SITE INICIAL
+
+1. Extrai o ZIP.
+2. Abre index.html no navegador para experimentar.
+3. O protótipo inclui Início, Classificação, Eventos & Quests e painel de administração.
+4. Adiciona jogadores, publica eventos e atribui pontos no painel.
+5. Os dados ficam guardados no localStorage deste navegador.
+
+IMPORTANTE: esta é uma primeira versão de demonstração. A palavra-passe local não é segurança real e os dados não são partilhados entre jogadores/dispositivos. Antes de publicar o site, vamos ligar uma base de dados e autenticação seguras (por exemplo, Supabase) e alojar gratuitamente no Cloudflare Pages. Não uses esta versão local como painel público de produção.
